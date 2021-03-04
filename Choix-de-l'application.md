@@ -39,44 +39,55 @@
 ***
 
 Le site sera composer de 4 pages:
+```
   ->une page Authentification: - Permet de créer son profil
                                                   - Se connecter
                                                   - Modifier et Enregistrer son profil
-  
+```  
+``` 
   ->une page Produit: - Identifier le produit
                                     - Identifier sa disponibilité
                                     - Indiquer le prix 
                                     - Voir un descriptif pdt
                                     - Sélectionner le pdt
                                     - Ajouter une quantité 
-   
+``` 
+```    
   ->une page Panier: - Récapitulatif de ma commande
                                   - Modifier / Retirer la quantité
                                   - Valider mon panier
                                   - Effectuer mon paiement 
-                                    
+``` 
+```                                     
   ->une page Contact:  - Contacter l'entreprise par Mail
                                      - Contacter l'entreprise par Téléphone
                                      - Introduire les mentions légales, CGV et FAQ
                                      - Qui nous sommes?
+``` 
+***
 
-3_ Avantages d'un e-commerce:
+## III ) Avantages d'un e-commerce:
             - Marché en pleine essors au vue de la crise sanitaire
             - Touche une multitude de clients
             - Boutique ouverte 24h/24 et 7j/7
             - Adaptation facile et rapide aux tendances 
 
-4_ Inconvénients d'un e-commerce:
+***
+
+## IV ) Inconvénients d'un e-commerce:
             - Forte concurrence
             - Pb techniques = Site indisponible
             - Patience du client pour avoir des réponses à ses questions
             - Sécurité des informations PRIMORDIAL
 
-5_ Histoire, Dates clés du e-commerce:
-     (https://audit-site-ecommerce.com/definition-e-commerce/)
-Le e-commerce est l'utilisation d'un media électronique, digital pour une transaction commerciale à distance. Il est née en France dans les années 90 grâce au minitel aui a fait les beaux jours de La Redoute et  des 3suisses. La première transaction à distance par CB s'est faite en 1994 par Phil Brandenberger. La directive européenne sur le commerce électronique a été transposée en France par la loi pour la confiance dans l'économie numérique de 2004.
-Après 25 ans, le CA du E-commerce mondial ne cesse d'augmenter : 
-                                    1. Amazon (233milliards- Etats-Unis) 
-                                    2. JD.com (56 milliards- Chine)
-                                    3. Alibaba (40 milliards- Chine)
+***
 
+## V ) Histoire, Dates clés du e-commerce:
+     (https://audit-site-ecommerce.com/definition-e-commerce/)
+> Le e-commerce est l'utilisation d'un media électronique, digital pour une transaction commerciale à distance. Il est née en France dans les années 90 grâce au minitel aui a fait les beaux jours de La Redoute et  des 3suisses. La première transaction à distance par CB s'est faite en 1994 par Phil Brandenberger. La directive européenne sur le commerce électronique a été transposée en France par la loi pour la confiance dans l'économie numérique de 2004.  
+> Après 25 ans, le CA du E-commerce mondial ne cesse d'augmenter :  
+``` 
+                   1. Amazon (233milliards- Etats-Unis)  
+                   2. JD.com (56 milliards- Chine)  
+                   3. Alibaba (40 milliards- Chine)  
+``` 
