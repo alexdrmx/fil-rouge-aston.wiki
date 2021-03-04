@@ -54,3 +54,9 @@ Le site sera composer de 4 pages:
 
 5_ Histoire, Dates clés du e-commerce:
      (https://audit-site-ecommerce.com/definition-e-commerce/)
+Le e-commerce est l'utilisation d'un media électronique, digital pour une transaction commerciale à distance. Il est née en France dans les années 90 grâce au minitel aui a fait les beaux jours de La Redoute et  des 3suisses. La première transaction à distance par CB s'est faite en 1994 par Phil Brandenberger. La directive européenne sur le commerce électronique a été transposée en France par la loi pour la confiance dans l'économie numérique de 2004.
+Après 25 ans, le CA du E-commerce mondial ne cesse d'augmenter : 
+                                    1. Amazon (233milliards- Etats-Unis) 
+                                    2. JD.com (56 milliards- Chine)
+                                    3. Alibaba (40 milliards- Chine)
+
