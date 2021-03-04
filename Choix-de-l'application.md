@@ -3,34 +3,14 @@
 
 ***
 
+Nous avons décider de créer un site E-commerce permettant de vendre des livres. Il vise les consommateurs qui aime lire ou simplement amateurs bibliophiles.  
 
-### QUOI ?  
-> Site E-commerce, site permettant de vendre des livres.  
-
-### QUI ?  
-
-> Vise les consommateurs qui aime lire ou simple amateurs bibliophiles  
-
-### OU?  
-
-> 1. Vise la France Métropolitaine, avec une possibilité de traduction anglaise.  
-> 2. Site responsive pour tout type de support (ordi, téléphone, ...)  
-
-### QUAND? 
- 
-> Disponible 24h/24 , 7j/7
+Ce site sera disponible en France Métropolitaine, avec une possibilité de traduction anglaise. Il sera responsive pour tout types de support (ordinateur, téléphone,...). Il sera accessible 24h/24 et 7j/7.
 
 ### COMMENT? 
-
 > (...A définir durant le projet...)
 
-### COMBIEN ?
-
-> GRATOSSSSSSSSS ON N'EST TROP GENTIL
-
-### POURQUOI?
-> 1.Creer une expérience de qualité aux visiteurs du site.  
-> 2. Gestion quotidienne des activités e-commerce (suivi des commandes, mise à jour du catalogue produit).
+Nous souhaitons créer une expérience de qualité aux visiteurs du site et d'avoir à disposition des gestions des activités e-commerce ( suivi de commande, mise à jour du catalogue produit,...)
 
 ***
 
