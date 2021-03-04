@@ -13,7 +13,13 @@ Il nous permettra donc de créer une application web **responsive design** perme
 ### Côté Back-end : [Python](https://www.python.org/) depuis le framework [Flask](https://fr.wikipedia.org/wiki/Flask_(framework))
 
 Nous avons fait le choix de travailler via Python car c'est un langage de programmation sur lequel nous avons déjà tous un peu d'expérience concernant ce langage.
-> P
+> Python est un langage de programmation interprété (automatiquement compilé) qui favorise la programmation impérative, structurelle, fonctionnelle et orientée objets. Ce langage à été crée par Guido van Rossum en 1991.  
+
+> Python est doté d'un fort typage dynamique, une gestion automatique de la mémoire par ramasse-miettes et d'un système de gestion d'exceptions. Il est donc similaire à Perl ou encore Ruby.  
+
+> Les avantages de Python sont nombreux , c'est un langage qui permet une meilleure productivité, qui est portable, gratuit et Open-Source. C'est également un langage facilement intégrable et offrant de nombreuses opportunités dans l'IoT (Internet des objets).  
+
+> Python possède cependant des inconvénients comme la limitation de la vitesse d’exécution du code, Un difficile utilisation sur de la programmation mobile ainsi qu'un sous développement des bases de données.
 
 
 ***
