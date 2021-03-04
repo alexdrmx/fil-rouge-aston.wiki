@@ -1,5 +1,5 @@
 *
-###1_Choix de l'application: 
+1_Choix de l'application: 
 
 -QUOI?
  Site E-commerce, site permettant de vendre des livres.
