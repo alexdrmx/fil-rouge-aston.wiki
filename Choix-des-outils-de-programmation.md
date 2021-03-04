@@ -25,3 +25,8 @@ Nous avons fait le choix de travailler via Python car c'est un langage de progra
 ***
 
 ### Côté Bases de données : [SQLite](https://www.sqlite.org/index.html) ou [PostgreSQL](https://www.postgresql.org/)
+
+Python Flask nous offre la possibilité d'utiliser deux langages de programmation , **SQLite** et **PostgreSQL**.  
+> SQLite est une bibliothèque écrite en langage C qui propose un moteur de base de données relationnelle accessible par le langage SQL. La première version de cette bibliothèque est parue en 2000 , Richard Hipp en est le créateur.  
+
+> PostgreSQL est un système de gestion de base de données relationnelle et objet (SGBDRO). C'est un outil libre disponible selon les termes d'une licence de type BSD (licence permettant aux utilisateurs de réutiliser le logiciel sans contraintes). Ce système à été crée en 1996 par Michael Stonebraker .
