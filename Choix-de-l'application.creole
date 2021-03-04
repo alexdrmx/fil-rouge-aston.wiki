@@ -1,14 +1,14 @@
 
 1_Choix de l'application: 
 
--QUOI?
- Site E-commerce, site permettant de vendre des livres.
--QUI?
- Vise les consommateurs qui aime lire ou simple amateurs bibliophiles
--OU?
-1. Vise la France Métropolitaine, avec une possibilité de traduction anglaise.
-2. Site responsive pour tout type de support (ordi, téléphone, ...)
--QUAND? 
+-QUOI?  
+ Site E-commerce, site permettant de vendre des livres.  
+-QUI?  
+ Vise les consommateurs qui aime lire ou simple amateurs bibliophiles  
+-OU?  
+1. Vise la France Métropolitaine, avec une possibilité de traduction anglaise.  
+2. Site responsive pour tout type de support (ordi, téléphone, ...)  
+-QUAND?  
 Disponible 24h/24 , 7j/7
 -COMMENT? 
 (...A définir durant le projet...)
