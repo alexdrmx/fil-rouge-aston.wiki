@@ -1,23 +1,42 @@
 
-1_Choix de l'application: 
+## I) Choix de l'application: 
 
--QUOI?  
- Site E-commerce, site permettant de vendre des livres.  
--QUI?  
- Vise les consommateurs qui aime lire ou simple amateurs bibliophiles  
--OU?  
-1. Vise la France Métropolitaine, avec une possibilité de traduction anglaise.  
-2. Site responsive pour tout type de support (ordi, téléphone, ...)  
--QUAND?  
-Disponible 24h/24 , 7j/7
--COMMENT? 
-(...A définir durant le projet...)
--COMBIEN?
- GRATOSSSSSSSSS ON N'EST TROP GENTIL
--POURQUOI? 1.Creer une expérience de qualité aux visiteurs du site.
-                       2. Gestion quotidienne des activités e-commerce (suivi des commandes, mise à jour du catalogue produit).
+***
 
-2_Constitution de l'appli:
+
+### QUOI ?  
+> Site E-commerce, site permettant de vendre des livres.  
+
+### QUI ?  
+
+> Vise les consommateurs qui aime lire ou simple amateurs bibliophiles  
+
+### OU?  
+
+> 1. Vise la France Métropolitaine, avec une possibilité de traduction anglaise.  
+> 2. Site responsive pour tout type de support (ordi, téléphone, ...)  
+
+### QUAND? 
+ 
+> Disponible 24h/24 , 7j/7
+
+### COMMENT? 
+
+> (...A définir durant le projet...)
+
+### COMBIEN ?
+
+> GRATOSSSSSSSSS ON N'EST TROP GENTIL
+
+### POURQUOI?
+> 1.Creer une expérience de qualité aux visiteurs du site.  
+> 2. Gestion quotidienne des activités e-commerce (suivi des commandes, mise à jour du catalogue produit).
+
+***
+
+## II ) Constitution de l'appli:
+
+***
 
 Le site sera composer de 4 pages:
   ->une page Authentification: - Permet de créer son profil
