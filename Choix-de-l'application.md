@@ -3,7 +3,7 @@
 
 ***
 
-Nous avons décider de créer un site E-commerce permettant de vendre des livres. Il vise les consommateurs qui aime lire ou simplement amateurs bibliophiles.  
+Nous avons décider de créer un site E-commerce permettant de vendre des livres. Il vise les consommateurs qui aime lire ou simple amateurs bibliophiles.  
 
 Ce site sera disponible en France Métropolitaine, avec une possibilité de traduction anglaise. Il sera responsive pour tout types de support (ordinateur, téléphone,...). Il sera accessible 24h/24 et 7j/7.
 
